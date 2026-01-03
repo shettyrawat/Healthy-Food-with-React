@@ -1,0 +1,21 @@
+.sh-class {
+   
+    color: rgb(255, 255, 255);
+        margin: 2px;
+        background-color: hsl(0, 61%, 46%);
+        border: 2px solid rgb(0, 255, 89);
+    }
+
+.shspan {
+    color: #56ac14 ;
+    font-weight: 700;
+
+ 
+}
+.buttonCss{
+    float: right;
+
+}
+.buttonCss:hover {
+    background-color: rgb(81, 214, 9) !important;
+}
